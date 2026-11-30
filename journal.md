@@ -3,10 +3,11 @@ title: "OpenRack"
 github: "https://github.com/ELPatitoLoco/OpenRack/"
 description: "The most accessible, cheapest possible rack for anyone starting or wanting to start their own home lab, the project features an open modular server rack meant to be built from the cheapest materials possible without compromising quality and reliability."
 created_at: "2026-11-10"
-total_time: "12h 30m"
+total_time: "13h 12m"
 ---
 
 # November 17, 2026: Research, objectives and cad modeling!
+<!-- fabricate:entry 3285 -->
 
 First off, I have to admit I started this project because I'm a bit too cheap to go out and buy some secondhand low-end rack, knowing I could try and make one myself with far better quality and a more affordable price, or at least learn how to make one.  
 The idea for the rack is to make it out of wood since it's the most available material anywhere and it tends to be pretty cheap, also, it's pretty easy to assemble since you'll only need a couple of tools and screws.  
@@ -30,6 +31,7 @@ I've got a list of ideas I'd like to elaborate on next:
 **Total time spent: 6h 30m**
 
 # November 20, 2026: Update cad model, add options, remove wheel mechanism
+<!-- fabricate:entry 3528 -->
 
 Since the last journal, I've added a couple of qol features into the design. Now you can select the type of rack you wish to build, and a new model matching your choices will be generated. I want to look further into auto generating drawings for the design, but given the simplicity of the construction process (cutting and screwing 6 wood posts together) I might drop this idea in favor of simple building instructions.
 
@@ -60,6 +62,7 @@ _Unrelated but also why is it impossible to have newlines in this journal? So ug
 **Total time spent: 4h**
 
 # November 26, 2026: More customization options/Cad design tweaks
+<!-- fabricate:entry 3949 -->
 
 Added some options, tweaked the old design to be scalable. At this point not much is left to do just the bom, github and drawings. 
 _This update took more time into changing old design features that were incompatible with scaling or customization rather than new features._
@@ -71,3 +74,13 @@ Whats left for the cad design:
 ![](https://fabricate.hackclub-assets.com/17bbe05c7617312a4b806deada8fa30bdc95658d11289b7009b0d0eefc6d7c37/image-png/imagen.png)
 
 **Total time spent: 2h**
+
+# November 30, 2026: Setup github repo!
+<!-- fabricate:entry 4249 -->
+
+Got the github repo going! Added the journals and made a description for the project, the later is subject to change until the end of the project. Still have to make a bom but thats gonna get a bit hard given the liberty of materials you can use.
+
+![](https://fabricate.hackclub-assets.com/c40ebea33efd9b16faf1b68666947032536241167ef49f6bdfaf5e578d833679/image-png/imagen.png)
+_Funny unecesary long screenshot_
+
+**Total time spent: 42m**
