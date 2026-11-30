@@ -1,0 +1,73 @@
+---
+title: "OpenRack"
+github: "https://github.com/ELPatitoLoco/OpenRack/"
+description: "The most accessible, cheapest possible rack for anyone starting or wanting to start their own home lab, the project features an open modular server rack meant to be built from the cheapest materials possible without compromising quality and reliability."
+created_at: "2026-11-10"
+total_time: "12h 30m"
+---
+
+# November 17, 2026: Research, objectives and cad modeling!
+
+First off, I have to admit I started this project because I'm a bit too cheap to go out and buy some secondhand low-end rack, knowing I could try and make one myself with far better quality and a more affordable price, or at least learn how to make one.  
+The idea for the rack is to make it out of wood since it's the most available material anywhere and it tends to be pretty cheap, also, it's pretty easy to assemble since you'll only need a couple of tools and screws.  
+The idea is pretty simple, so I spent the next couple hours researching the rack standards and all of its specifics and came out with this:  
+- For standard server equipment we'll need to build a 19" rack (483mm), thats how wide the rack is from post to post
+- The servers have to be mounted into vertical rails with M5 clip nuts, these are present both in the front and back of the rack
+- There isn't a defined standard depth, but I decided to arbitrarily use 1m, this may change in the future    
+These are just some highlights on the general idea of the rack, most of the time I spent looking at the specific measurements so I could translate all of this into CAD later. All the info about the server rack measurements can be found in the [EIA-310 standard](https://qsupport.quantum.com/kb/flare/Content/Myriad/DocSite/Topics/PDFs/EIA-Std-RS310-1968-Ltr-8p.pdf).
+  
+The rest of the time, around 4 hours, I spent modeling all of this into CAD.  
+![](https://fabricate.hackclub-assets.com/d4bb552720c03c84f24c53d1cee62ade9adf5d2920011548471b9a1aeb6f837b/image-png/imagen.png)
+![](https://fabricate.hackclub-assets.com/5704425af7d8ecd754c812227946e4505867df487926218fffa89e3fb51f324e/image-png/Rack.png)  
+
+For the time being I think I accomplished the bare minimum for this project, a working functional rack. So what's next?  
+I've got a list of ideas I'd like to elaborate on next:
+- Wheel mechanism
+- Cheaper custom rails (official ones are very expensive)
+- Custom lighting
+- Enclosure?
+
+**Total time spent: 6h 30m**
+
+# November 20, 2026: Update cad model, add options, remove wheel mechanism
+
+Since the last journal, I've added a couple of qol features into the design. Now you can select the type of rack you wish to build, and a new model matching your choices will be generated. I want to look further into auto generating drawings for the design, but given the simplicity of the construction process (cutting and screwing 6 wood posts together) I might drop this idea in favor of simple building instructions.
+
+**Rack type**
+
+![](https://fabricate.hackclub-assets.com/313e4b4960f87103ba5241924903add7576e037aa48d58f303ebf6ee55380b1a/image-png/imagen.png)
+
+**Drawing**
+
+![](https://fabricate.hackclub-assets.com/417c0902de47f1e6ea39d2909d1e11999121efab879a407d2036e91e86d58959/image-png/imagen.png)
+
+I've also modeled a sketch of one of my servers for demonstration. It's a Proliant 2U DL380 9th gen.
+
+![](https://fabricate.hackclub-assets.com/ed004eb0d55c359bca9aa7cf1f28f9aec7700cb5b320fdb143eb75c6ba7120fb/image-png/Assembly%201.png)
+
+![](https://fabricate.hackclub-assets.com/69779c8fce6bb4d44d7e76e65aaac6c064acd586176c52ca6a64627bc3bd4c51/image-png/Assembly%201%281%29.png)
+
+_(It's dumb and simple, but I thought it'd be cool)_
+
+As for right now, I'm working on the remaining features and, most importantly, accessibility for the design. This is so anyone can build the rack with whatever needs they have. If you have restricted space or bigger needs than the default design, you should be able to use the onshape design to generate a rack tailored to your needs.
+
+Last but not least, unfortunately, I've come to the conclusion that the wheel mechanism is too complex for the cheap price point the project aims for and is vastly out of my capabilities. The idea was to have a set of wheels hidden underneath the rack that could be retracted into lifting the rack and move it when necessary and then hidden again when lowering the rack, the space underneath the rack is really small and constrained to the dimensions of the wood posts, leaving no space for commercial lift wheels and no space for custom ones or at least not any I could think of. This was a very ambitious idea but still it was fun to try.
+
+Anyway, this doesn't mean the rack can't have wheels. Any kind of caster wheels that hold the weight of the servers can be attached and used, it's just that the wheels must have a way to stop and that there will be a small gap between the rack and the floor which is annoying.                                         
+.                                                                                                              
+_Unrelated but also why is it impossible to have newlines in this journal? So ugly._
+
+**Total time spent: 4h**
+
+# November 26, 2026: More customization options/Cad design tweaks
+
+Added some options, tweaked the old design to be scalable. At this point not much is left to do just the bom, github and drawings. 
+_This update took more time into changing old design features that were incompatible with scaling or customization rather than new features._
+Whats left for the cad design:
+- Custom Rails
+- Enclosure
+- Some customization options
+
+![](https://fabricate.hackclub-assets.com/17bbe05c7617312a4b806deada8fa30bdc95658d11289b7009b0d0eefc6d7c37/image-png/imagen.png)
+
+**Total time spent: 2h**
