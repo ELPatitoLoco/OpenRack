@@ -3,7 +3,7 @@ title: "OpenRack"
 github: "https://github.com/ELPatitoLoco/OpenRack/"
 description: "The most accessible, cheapest possible rack for anyone starting or wanting to start their own home lab, the project features an open modular server rack meant to be built from the cheapest materials possible without compromising quality and reliability."
 created_at: "2026-11-10"
-total_time: "13h 12m"
+total_time: "19h 42m"
 ---
 
 # November 17, 2026: Research, objectives and cad modeling!
@@ -84,3 +84,27 @@ Got the github repo going! Added the journals and made a description for the pro
 _Funny unecesary long screenshot_
 
 **Total time spent: 42m**
+
+# December 27, 2026: Long time no see! New door, lots of small impovements, bom!
+<!-- fabricate:entry 8048 -->
+
+Since the last journal I've had many things going on, and finally can post again! I designed a simple door for the rack, this could be seen in the last post thought I did not include it, also I've forgotten to mention many things I've made or completed. In short here's the things I've added or finished:
+- Full enclosure except for the back, the interior walls will be lined with noise absorbing material to mitigate the loud *** servers.
+- Simple door with holes for mounting cooling fans, hopefully Noctua ones. Might want to look into dust filters tho might be out of the scope of this project.
+- Custom wooden rails, this will make mounting servers orders of magnitude cheaper! Still want to add some sliding functionality!
+- Auto calculated total length of the wood posts, needed for the bom.
+- Made a preliminary bom, the research took longer than I thought and gave me quite an idea of what I'm still missing to make this a full planned build, it also made me realize the project is getting quite expensive, I'll have to look into that.
+
+On another note, I've had to drop the idea of auto generating drawings/building plans for the rack, this is a bit sad since I hoped to achieve more accessibility with this, but honestly the benefits are not worth the hassle, the rack itself is already stupid simple to build and the assembly is not complex enough to need any kind of drawings. I feel like if anyone is already looking down the path of a diy rack instead of buying one, they probably have the skills to figure it out or are willing to learn them in order to build one. This doesn't mean I won't try to make it easy to build or anything, quite the opposite.
+
+In the subject of pricing, I've realized that thought the core parts of the rack are extremely cheap, just a couple of euros for the wood, the "add-ons" or parts that are not strictly necessary add up to quite the amount, this includes the  side panels, wheels sound absorbing foam, door...
+This has made me realize I need to search for cheaper alternatives or some clever solutions since this affects the core objective of the project, an affordable cheap rack. Although I think this objective has been accomplished in a way since the more barebones version of the rack is really cheap and affordable, I would still like to accomplish a better quality or atleast be able to give the option to choose without having to add absurd prices.
+
+That's it for this journal, I hope I remembered to mention everything I had to, thanks for reading along.
+
+![](https://fabricate.hackclub-assets.com/2c054cbca6fb80b8b81ea94d485968eaf6e42f7a0d99ecd47aacce5b874da316/image-png/Final%20Assembly.png)
+
+
+![](https://fabricate.hackclub-assets.com/e11ab8b6e9f7e636ff0f609589a3498edf859c5623d616c98e9dc3f07fbfff30/image-png/imagen.png)
+
+**Total time spent: 6h 30m**
